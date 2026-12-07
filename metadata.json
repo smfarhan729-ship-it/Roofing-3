@@ -1,0 +1,6 @@
+{
+  "name": "S & S Roofing",
+  "description": "S & S Roofing is a San Antonio roofing contractor handling roof repairs, installations, and preventive maintenance for homes and commercial properties.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
